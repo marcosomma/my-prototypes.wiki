@@ -8,6 +8,17 @@ Add Array, Numbers, Object and String prototypes in your project.
  ```  require('my-prototypes').init()  ``` 
 
 ***
+## Version 0.7.2
+Add wiky documentation
+
+***
+## Version 0.7.1
+Stable version
+
+##### Object prototypes#####
+- [getValues](https://github.com/marcosomma/my-prototypes/wiki/Object#getvalueskey1key2keyn)
+
+***
 ## Version 0.7.0
 Stable version
  
@@ -50,16 +61,3 @@ Stable version
 - [substringAfterTo](https://github.com/marcosomma/my-prototypes/wiki/Strings#substringafterto)
 - [substringBeforeTo](https://github.com/marcosomma/my-prototypes/wiki/Strings#substringbeforeto)
 - [validateContent](https://github.com/marcosomma/my-prototypes/wiki/Strings#validatecontent) (dateEU, dateUS, time, email, ip-address, alphanumeric and phone)
-
-
-***
-## Version 0.7.1
-Stable version
-
-##### Object prototypes#####
-- [getValues](https://github.com/marcosomma/my-prototypes/wiki/Object#getvalueskey1key2keyn)
-
-
-***
-## Version 0.7.2
-Add wiky documentation
