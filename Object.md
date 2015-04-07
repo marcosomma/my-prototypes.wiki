@@ -50,3 +50,14 @@
 	result
 
 	 ``` ["value1",{subkey1:"subvalue1",subkey2:"subvalue2"},["subvalue1","subvalue2"]] ```
+
+- ### getValues(["key1","key2"....,"keyN"])
+	*Get specific values (only accept an ARRAY as search params)*
+
+	``` var o = {key1:"value1",key2:{subkey1:"subvalue1",subkey2:"subvalue2"},key3:["subvalue1","subvalue2"]}; ```
+
+	``` o.getValues(["key1","key3"]); ```
+
+	result
+
+	 ``` ["value1",["subvalue1","subvalue2"]] ```
