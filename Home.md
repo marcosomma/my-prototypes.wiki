@@ -10,7 +10,7 @@ Add Array, Numbers, Object and String prototypes in your project.
 ***
 ## Version 0.7.0
 Stable version
-*Prototypes* : 
+ 
 ##### Array prototypes#####
 - [first](https://github.com/marcosomma/my-prototypes/wiki/Array#first)
 - [last](https://github.com/marcosomma/my-prototypes/wiki/Array#last)
@@ -55,6 +55,11 @@ Stable version
 ***
 ## Version 0.7.1
 Stable version
-*Prototypes* : 
+
 ##### Object prototypes#####
 - [getValues](https://github.com/marcosomma/my-prototypes/wiki/Object#getvalueskey1key2keyn)
+
+
+***
+## Version 0.7.2
+Add wiky documentation
