@@ -8,6 +8,14 @@ Add Array, Numbers, Object and String prototypes in your project.
  ```  require('my-prototypes').init()  ``` 
 
 ***
+## Version 0.7.4
+Split test file in specific tests files. 
+
+***
+## Version 0.7.3
+Updated DEV dependency for fix building in CircleCI
+
+***
 ## Version 0.7.2
 Add wiky documentation
 
